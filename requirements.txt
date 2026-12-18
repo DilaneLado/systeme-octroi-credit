@@ -1,0 +1,14 @@
+asgiref==3.14.0
+Django==5.2.20
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+mysqlclient==2.3.2
+psycopg==3.3.10
+psycopg-binary==3.3.10
+python-dotenv==1.2.4
+sqlparse==0.6.1
+typing_extensions==4.16.0
+streamlit>=1.40,<2.0
+plotly>=5.24,<7.0
+pandas>=2.2,<4.0
+requests>=2.32,<3.0

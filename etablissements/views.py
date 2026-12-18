@@ -1,3 +1,9 @@
-from django.shortcuts import render
+from rest_framework.viewsets import ReadOnlyModelViewSet
 
-# Create your views here.
+from .models import EtablissementFinancier
+from .serializers import EtablissementSerializer
+
+
+class EtablissementViewSet(ReadOnlyModelViewSet):
+    queryset = EtablissementFinancier.objects.all()
+    serializer_class = EtablissementSerializer

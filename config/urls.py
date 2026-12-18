@@ -15,8 +15,15 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
+
+from config.api_views import TableauDeBordView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('api/tableau-de-bord/', TableauDeBordView.as_view(), name='api-tableau-de-bord'),
+    path('api/clients/', include('clients.urls')),
+    path('api/etablissements/', include('etablissements.urls')),
+    path('api/demandes/', include('credits.urls')),
+    path('api/analyses/', include('analyses.urls')),
 ]
